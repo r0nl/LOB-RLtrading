@@ -1,0 +1,3 @@
+C:\mingw64\bin\cmake.exe -E rm -f CMakeFiles\fast_lob.dir/objects.a
+C:\mingw64\bin\ar.exe qc CMakeFiles\fast_lob.dir/objects.a @CMakeFiles\fast_lob.dir\objects1.rsp
+C:\mingw64\bin\c++.exe -static -static-libgcc -static-libstdc++ -shared -o fast_lob.cp39-win_amd64.pyd -Wl,--major-image-version,0,--minor-image-version,0 -Wl,--whole-archive CMakeFiles\fast_lob.dir/objects.a -Wl,--no-whole-archive @CMakeFiles\fast_lob.dir\linkLibs.rsp

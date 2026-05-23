@@ -1,0 +1,16 @@
+[Sat May 23 12:39:41 2026] OrderBook initialized successfully.
+[Sat May 23 12:39:41 2026] RECEIVED: Order 1 | Side: BUY | Price: 100 | Qty: 50
+[Sat May 23 12:39:41 2026] ADDED TO BOOK: Order 1 | Price: 100 | Remainder Qty: 50
+[Sat May 23 12:48:07 2026] OrderBook initialized successfully.
+[Sat May 23 12:48:07 2026] OrderBook initialized successfully.
+[Sat May 23 12:48:07 2026] RECEIVED: Order 1001 | Side: SELL | Price: 101 | Qty: 12
+[Sat May 23 12:48:07 2026] ADDED TO BOOK: Order 1001 | Price: 101 | Remainder Qty: 12
+[Sat May 23 12:48:07 2026] RECEIVED: Order 1002 | Side: SELL | Price: 101 | Qty: 22
+[Sat May 23 12:48:07 2026] ADDED TO BOOK: Order 1002 | Price: 101 | Remainder Qty: 22
+[Sat May 23 12:48:07 2026] RECEIVED: Order 1003 | Side: BUY | Price: 111 | Qty: 100
+[Sat May 23 12:48:07 2026] TRADE: Buyer 1003 bought 12 from Seller 1001 at Price 101
+[Sat May 23 12:48:07 2026] TRADE: Buyer 1003 bought 22 from Seller 1002 at Price 101
+[Sat May 23 12:48:07 2026] ADDED TO BOOK: Order 1003 | Price: 111 | Remainder Qty: 66
+[Sat May 23 12:48:07 2026] RECEIVED: Order 1004 | Side: SELL | Price: 101 | Qty: 100
+[Sat May 23 12:48:07 2026] TRADE: Seller 1004 sold 66 to Buyer 1003 at Price 111
+[Sat May 23 12:48:07 2026] ADDED TO BOOK: Order 1004 | Price: 101 | Remainder Qty: 34

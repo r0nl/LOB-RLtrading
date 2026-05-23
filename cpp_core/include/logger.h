@@ -11,10 +11,10 @@ private:
     std::mutex log_mutex;
 
     Logger() {
-        // Initializes the log file in the dedicated directory
-        log_file.open("../logs/engine.log", std::ios::out | std::ios::app);
+        // Corrected path: Assumes execution from the LOB-RLtrading root
+        log_file.open("logs/engine.log", std::ios::out | std::ios::app);
         if (!log_file.is_open()) {
-            std::cerr << "Failed to open log file!" << std::endl;
+            std::cerr << "Failed to open log file at logs/engine.log!" << std::endl;
         }
     }
 
